@@ -10,7 +10,7 @@
 
 ### Zadania domowe. Termin: 4 marca 2015, godz 23:59.
 
-* Przerób lekcje „Wczytywanie, wypisywanie, zmienne”, „Instrukcja warunkowa if”, „Instrukcja przypisania i typ znakowy char”, „Pętla while” z kursu [[wstępu do programowania|http://main2.edu.pl/main2/courses/show/6/]].
+* Przerób lekcje "Pierwszy program w C++", "Wczytywanie, wypisywanie, zmienne", "Instrukcja warunkowa if", "Instrukcja przypisania i typ znakowy char", "Pętla while" z kursu [[wstępu do programowania|http://main2.edu.pl/main2/courses/show/6/]].
 
 * Rozwiąż zadania z kursu. Wynikiem powinny pliki: 
 
