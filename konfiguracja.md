@@ -8,7 +8,7 @@
 
 - Zapisz się na kurs wstępu do programowania.
 
-- (w domu - w pracowni program jest zainstalowany) Zainstaluj Code::Blocks zgodnie z instrukcją z [[pierwszej lekcji|http://main2.edu.pl/main2/courses/show/6/4/]].
+- (w domu - w pracowni program jest zainstalowany) Zainstaluj Code::Blocks zgodnie z instrukcją z [[pierwszej lekcji|http://main2.edu.pl/main2/courses/show/6/4/]] kursu wstępu do programowania.
 
 - Sklonuj [[nasze repozytorium|https://github.com/anagorko/zpk2014]].
 
