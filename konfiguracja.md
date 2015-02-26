@@ -12,7 +12,7 @@
 
 - Za pomocą narzędzia do obsługi GitHub sklonuj [[nasze repozytorium|https://github.com/anagorko/zpk2014]].
 
-- W utworzonej kopii repozytorium utwórz katalog "home/\<Twój nick\>/z1".
+- W utworzonej kopii repozytorium (domyślnie Dokumenty\GitHub\zpk2014) utwórz katalog "home/\<Twój nick\>/z1".
 
 - Uruchom Code::Blocks, utwórz program
 
