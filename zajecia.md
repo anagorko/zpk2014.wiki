@@ -19,4 +19,4 @@
 
 zamieszczone w katalogu home/\<Twój nick\>/z1/ w repozytorium.
 
-* Swoje rozwiązania przetestuj zgłaszając je w serwisie MAIN2.
+* Swoje rozwiązania przetestuj zgłaszając je w serwisie [[MAIN2|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/submissions/]].
