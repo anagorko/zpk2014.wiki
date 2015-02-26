@@ -12,7 +12,7 @@
 
 - Sklonuj [[nasze repozytorium|https://github.com/anagorko/zpk2014]].
 
-- W utworzonej kopii repozytorium utwórz katalog "home/<Twój nick>/z1".
+- W utworzonej kopii repozytorium utwórz katalog "home/\<Twój nick\>/z1".
 
 - Uruchom Code::Blocks, utwórz program
 
@@ -23,7 +23,7 @@
 >    std::cout << "Witamy na pokladzie!" << std::endl;
 >}
 
-  i zapisz go w katalogu "home/<Twój nick>/z1" jako "witamy.cpp".
+  i zapisz go w katalogu "home/\<Twój nick\>/z1" jako "witamy.cpp".
 
 - Wyślij utworzony plik do repozytorium za pomocą klienta GitHub (wpisz opis - description - np. "Pierwszy program" i użyj polecenia "commit")
 
