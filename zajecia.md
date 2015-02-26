@@ -4,7 +4,9 @@
 
 - [[Konfiguracja kont i oprogramowania|konfiguracja]].
 
-- Prezentacja o zajęciach.
+- Prezentacja na temat zajęć.
+
+- Omówienie zadań domowych.
 
 ### Zadania domowe. Termin: 4 marca 2015, godz 23:59.
 
