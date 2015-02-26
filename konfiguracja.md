@@ -16,7 +16,7 @@
 
 - Uruchom Code::Blocks, utwórz program
 
-> \#include<iostream>
+> \#include\<iostream\>
 >
 >int main()
 >{
