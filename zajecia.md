@@ -6,7 +6,7 @@
 
 - Prezentacja na temat zajęć.
 
-- Omówienie zadań domowych.
+- Omówienie zadań domowych. Pełne rozwiązanie zadania [[początek|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/poc/]] i schematy blokowe pozostałych zadań.
 
 ### Zadania domowe. Termin: 4 marca 2015, godz 23:59.
 
