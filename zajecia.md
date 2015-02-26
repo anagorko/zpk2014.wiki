@@ -1,12 +1,12 @@
 # Zajęcia
 
-## 26 lutego 2015
+## Pierwsze zajęcia, 26 lutego 2015
 
 - [[Konfiguracja kont i oprogramowania|konfiguracja]].
 
 - Prezentacja o zajęciach.
 
-- ## Zadania domowe. Termin: 4 marca 2015, godz 23:59.
+### Zadania domowe. Termin: 4 marca 2015, godz 23:59.
 
 * Przerób lekcje „Wczytywanie, wypisywanie, zmienne”, „Instrukcja warunkowa if”, „Instrukcja przypisania i typ znakowy char”, „Pętla while” z kursu [[wstępu do programowania|http://main2.edu.pl/main2/courses/show/6/]].
 
