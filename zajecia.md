@@ -11,8 +11,12 @@
 
 - Omówienie algorytmów do zadań z drugiej pracy domowej.
 
-    * [[Silnia|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/sil/]]
+    * [[Silnia|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/sil/]]:
         układ dwójkowy, zakresy typów całkowitoliczbowych, [[przekroczenie zakresu|https://www.ima.umn.edu/~arnold/disasters/ariane.html]]
+    * [[Na przemian|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/nap/]]:
+        jednoczesne wypisywanie i czytanie danych, obliczenia na bieżąco
+    * [[Pierwszy i ostatni|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/pie/]]:
+        [[dlaczego pieniędzy nie reprezentujemy za pomocą typu float?|http://stackoverflow.com/questions/3730019/why-not-use-double-or-float-to-represent-currency/3730040#3730040]], [[błędy zaokrągleń|https://www.ima.umn.edu/~arnold/disasters/patriot.html]], schemat blokowy rozwiązania
 
 ### Zadania domowe. Termin: 11 marca 2015, godz 23:59.
 
