@@ -26,7 +26,7 @@ zamieszczone w katalogu home/\<Twój nick\>/z1/ w repozytorium.
 
 * Rozwiąż zadania z kursu. Zadania z gwiazdką z nowych lekcji nie są obowiązkowe. Wynikiem powinny pliki: 
 
-> sil.cpp, nap.cpp, pie.cpp, (pap.cpp), lic.cpp, pal.cpp, oce.cpp, szy.cpp,
+> sil.cpp, nap.cpp, pie.cpp, (pap.cpp), lic.cpp, pal.cpp, oce.cpp, (szy.cpp),
 > nwd.cpp, wic.cpp, duz.cpp, (wes.cpp), kol.cpp, ost.cpp, dwa.cpp, (tas.cpp)
 
 zamieszczone w katalogu home/\<Twój nick\>/z2/ w repozytorium. (Nazwy plików w nawiasach odpowiadają zadaniom nieobowiązkowym.)
