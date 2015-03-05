@@ -26,11 +26,17 @@
     * [[Największy wspólny dzielnik|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/nwd/]]:
         napisz funkcję obliczającą nwd(a,b) i uogólnij wzór nwd(a,b,c) = nwd(nwd(a,b),c).
     * [[Wicemistrz|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/wic/]]:
-        napisz funkcję 
-
-> int najwieksza_mniejsza(int t[], int m) 
-
+        napisz funkcję int najwieksza_mniejsza(int t[], int m) 
         obliczającą największą liczbę w tablicy t mniejszą od m.
+    * [[Duże liczby|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/duz/]]:
+        jak reprezentować relacje "=, <=, >=, >" za pomocą relacji ">"?
+        jak zaimplementować relację ">" na napisach reprezentujących liczby?
+    * [[Koło|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/kol/]]:
+        formatowanie wyjścia (manipulatory setprecision i fixed)
+    * [[Ostatnia cyfra|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/ost/]]:
+        przepełnianie zakresu, obliczenia modulo 10, jak można wykorzystać cykl w ciągu ostatnich cyfr?
+    * [[Dwa markety|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/dwa/]]:
+        algorytmy "brute force", schemat blokowy rozwiązania
 
 ### Zadania domowe. Termin: 11 marca 2015, godz 23:59.
 
