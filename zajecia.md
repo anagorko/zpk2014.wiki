@@ -17,6 +17,13 @@
         jednoczesne wypisywanie i czytanie danych, obliczenia na bieżąco
     * [[Pierwszy i ostatni|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/pie/]]:
         [[dlaczego pieniędzy nie reprezentujemy za pomocą typu float?|http://stackoverflow.com/questions/3730019/why-not-use-double-or-float-to-represent-currency/3730040#3730040]], [[błędy zaokrągleń|https://www.ima.umn.edu/~arnold/disasters/patriot.html]], schemat blokowy rozwiązania
+    * [[Liczby pierwsze|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/lic/]]:
+        liczba złożona ma dzielnik nie większy od jej pierwiastka, jak sprawdzić, że d <= pierwiastek(l)?
+    * [[Palindrom|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/pal/]]:
+        klasa string i jej metody ([], .length())
+    * [[Oceny|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/oce/]]:
+        kubełki (przykład - zliczanie samogłosek); litery jako liczby, arytmetyka na literach
+    * 
 
 ### Zadania domowe. Termin: 11 marca 2015, godz 23:59.
 
