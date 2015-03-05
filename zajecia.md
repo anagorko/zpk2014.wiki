@@ -14,6 +14,9 @@
 
 - Omówienie algorytmów do zadań z drugiej pracy domowej.
 
+    * [[Silnia|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/sil/]]
+        układ dwójkowy, zakresy typów całkowitoliczbowych, [[przekroczenie zakresu|https://www.ima.umn.edu/~arnold/disasters/ariane.html]]
+
 ### Zadania domowe. Termin: 11 marca 2015, godz 23:59.
 
 * Rozwiąż zadania z "gwiazdką" wymienione powyżej. Wynikiem powinny pliki: 
