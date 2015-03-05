@@ -1,6 +1,12 @@
 # Zajęcia
 
-## Pierwsze zajęcia, 26 lutego 2015
+## <a name="z2"></a> Drugie zajęcia, 5 marca 2015
+
+- Omówienie zadań z "gwiazdką" z pracy domowej:
+-- [[Stół*|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/sto/]]
+
+
+## <a name="z1"></a> Pierwsze zajęcia, 26 lutego 2015
 
 - [[Konfiguracja kont i oprogramowania|konfiguracja]].
 
