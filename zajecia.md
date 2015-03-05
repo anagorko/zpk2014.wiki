@@ -2,6 +2,8 @@
 
 ## <a name="z2"></a> Drugie zajęcia, 5 marca 2015
 
+- Omówienie zadań domowych.
+
 - Omówienie zadań z "gwiazdką" z pracy domowej:
 
     [[Stół*|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/sto/]]
@@ -9,6 +11,8 @@
     [[Wielkanoc*|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/wie/]]
 
     [[Czy się zatrzyma?*|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/czy/]]
+
+- Omówienie algorytmów do zadań z drugiej pracy domowej.
 
 ### Zadania domowe. Termin: 11 marca 2015, godz 23:59.
 
@@ -26,6 +30,8 @@ zamieszczone w katalogu home/\<Twój nick\>/z1/ w repozytorium.
 > nwd.cpp, wic.cpp, duz.cpp, (wes.cpp), kol.cpp, ost.cpp, dwa.cpp, (tas.cpp)
 
 zamieszczone w katalogu home/\<Twój nick\>/z2/ w repozytorium. (Nazwy plików w nawiasach odpowiadają zadaniom nieobowiązkowym.)
+
+* Swoje rozwiązania przetestuj zgłaszając je w serwisie [[MAIN2|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/submissions/]].
 
 ## <a name="z1"></a> Pierwsze zajęcia, 26 lutego 2015
 
