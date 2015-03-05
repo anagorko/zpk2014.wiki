@@ -5,12 +5,9 @@
 - Omówienie zadań domowych.
 
 - Omówienie zadań z "gwiazdką" z pracy domowej:
-
-    [[Stół*|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/sto/]]
-
-    [[Wielkanoc*|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/wie/]]
-
-    [[Czy się zatrzyma?*|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/czy/]]
+    * [[Stół*|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/sto/]]
+    * [[Wielkanoc*|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/wie/]]
+    * [[Czy się zatrzyma?*|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/czy/]]
 
 - Omówienie algorytmów do zadań z drugiej pracy domowej.
 
