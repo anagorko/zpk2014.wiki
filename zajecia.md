@@ -27,7 +27,9 @@
         napisz funkcję obliczającą nwd(a,b) i uogólnij wzór nwd(a,b,c) = nwd(nwd(a,b),c).
     * [[Wicemistrz|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/wic/]]:
         napisz funkcję 
+
 > int najwieksza_mniejsza(int t[], int m) 
+
         obliczającą największą liczbę w tablicy t mniejszą od m.
 
 ### Zadania domowe. Termin: 11 marca 2015, godz 23:59.
