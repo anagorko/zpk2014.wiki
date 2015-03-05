@@ -10,6 +10,23 @@
 
     [[Czy się zatrzyma?*|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/czy/]]
 
+### Zadania domowe. Termin: 11 marca 2015, godz 23:59.
+
+* Rozwiąż zadania z "gwiazdką" wymienione powyżej. Wynikiem powinny pliki: 
+
+> sto.cpp, wie.cpp, czy.cpp
+
+zamieszczone w katalogu home/\<Twój nick\>/z1/ w repozytorium.
+
+* Przerób lekcje "Pętla for i tablice", "Więcej o pętlach i tablicach", "Funkcje", "Efektywność programów" z kursu [[wstępu do programowania|http://main2.edu.pl/main2/courses/show/6/]].
+
+* Rozwiąż zadania z kursu. Zadania z gwiazdką z nowych lekcji nie są obowiązkowe. Wynikiem powinny pliki: 
+
+> sil.cpp, nap.cpp, pie.cpp, (pap.cpp), lic.cpp, pal.cpp, oce.cpp, szy.cpp,
+> nwd.cpp, wic.cpp, duz.cpp, (wes.cpp), kol.cpp, ost.cpp, dwa.cpp, (tas.cpp)
+
+zamieszczone w katalogu home/\<Twój nick\>/z2/ w repozytorium. (Nazwy plików w nawiasach odpowiadają zadaniom nieobowiązkowym.)
+
 ## <a name="z1"></a> Pierwsze zajęcia, 26 lutego 2015
 
 - [[Konfiguracja kont i oprogramowania|konfiguracja]].
@@ -20,12 +37,12 @@
 
 ### Zadania domowe. Termin: 4 marca 2015, godz 23:59.
 
-* Przerób lekcje "Pierwszy program w C++", "Wczytywanie, wypisywanie, zmienne", "Instrukcja warunkowa if", "Instrukcja przypisania i typ znakowy char", "Pętla while" z kursu [[wstępu do programowania|http://main2.edu.pl/main2/courses/show/6/]].
+* Przerób lekcje "Pierwszy program w C++", "Wczytywanie, wypisywanie, zmienne", "Instrukcja warunkowa if", "Instrukcja przypisania i typ znakowy char", "Pętla while" z kursu [[wstępu do programowania|http://main2.edu.pl/main2/courses/show/6/]]. 
 
-* Rozwiąż zadania z kursu. Wynikiem powinny pliki: 
+* Rozwiąż zadania z kursu. Zadania z gwiazdką nie są w tej pracy domowej obowiązkowe. Wynikiem powinny pliki: 
 
->  nao.cpp, pro.cpp, cza.cpp, max.cpp, cwi.cpp, tro.cpp, sto.cpp, 
-> lan.cpp, kod.cpp, pod.cpp, wie.cpp, pot.cpp, pom.cpp, lus.cpp, czy.cpp  
+>  nao.cpp, pro.cpp, cza.cpp, max.cpp, cwi.cpp, tro.cpp, (sto.cpp), 
+> lan.cpp, kod.cpp, pod.cpp, (wie.cpp), pot.cpp, pom.cpp, lus.cpp, (czy.cpp)  
 
 zamieszczone w katalogu home/\<Twój nick\>/z1/ w repozytorium.
 
