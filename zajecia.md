@@ -1,5 +1,17 @@
 # Zajęcia
 
+## <a name="z3"></a> Trzecie zajęcia, 12 marca 2015
+
+- Klasy - prezentacja na przykładzie implementacji klasy Point
+
+### Zadania domowe. Termin: 25 marca 2015, godz 23:59.
+
+- Skopiuj pliki z katalogu zpk2014/z3/ do swojego katalogu w home/
+
+- Zmodyfikuj klasę Point tak, by reprezentowała punkty z przestrzeni trójwymiarowej
+
+- Zmodyfikuj program area.cpp tak, by obliczał pole trójkąta umieszczonego w 3D (wskazówka: skorzystaj ze wzoru Herona)
+
 ## <a name="z2"></a> Drugie zajęcia, 5 marca 2015
 
 - Omówienie zadań domowych.
