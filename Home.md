@@ -1,5 +1,7 @@
 # Programowanie Komputerowe, 2014-15
 
+[[Zasady zaliczenia|zaliczenie]].
+
 Potrzebne oprogramowanie: [[konfiguracja]].
 
 ## Zajęcia
