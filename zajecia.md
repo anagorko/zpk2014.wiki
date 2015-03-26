@@ -19,27 +19,42 @@ Plik vect.h:
 #include<math.h>
 using namespace std;
 
-class Vect;
+class Vect
 {
+    int dim;
     double* v;
 
 public:
-    Vect(int dim = 3)
+    Vect(int _dim = 3)
     {
-        v = new double[dim];
+        dim = _dim;
+        v = new double[_dim];
     }
 
+    Vect (int _dim, initializer_list<double> _v) : Vect(_dim)
+    {
+        int i = 0;
+        for (const double & d: _v) {
+            v[i++] = d;
+        }
+    }
+    
     ~Vect()
     {
+        cout << "destr" << endl;
+        
         delete[] v;
     }
 
     // konstruktor kopiujący
     Vect(const Vect &w);
     
+    Vect& operator=(const Vect &w);
+
     void setCoordinate(int,double);
     double getCoordinate(int) const;
-
+    int getDimension() const;
+    
     friend istream& operator>>(istream&, Vect&);
 
     Vect& operator+=(const Vect& p);
