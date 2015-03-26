@@ -125,6 +125,18 @@ c = (0.507093,0.507093,-0.676123,0.169031)
 d = (0.377964,0.377964,0.377964,-0.755929)
 ```
 
+Wskazówka - przykładowa implementacja metody setCoordinate
+
+```c++
+
+void Vect::setCoordinate(int n, double c)
+{
+    assert(n >= 0 && n < getDimension());
+    
+    v[n] = c;
+}
+```
+
 ## <a name="z3"></a> Trzecie zajęcia, 12 marca 2015
 
 - Zabawa w klasy - prezentacja na przykładzie implementacji klasy Point.
