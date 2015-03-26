@@ -9,7 +9,7 @@
 - Konstruktor kopiujący i podstawienie
 - Asercje
 
-### Zadanie domowe.
+### Zadanie domowe. Termin: 8 kwietnia, 23:59.
 
 Proszę napisać implementację klasy Vect reprezentującej wektor w przestrzeni n-wymiarowej. Poniżej deklaracja klasy, z wymuszoną dynamiczną alokacją pamięci. Pamiętaj o właściwej implementacji konstruktora kopiującego.
 
