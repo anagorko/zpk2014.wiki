@@ -22,7 +22,7 @@ Jeżeli chcesz przekazać zmienną (obiekt) przez referencję a nie chcesz zmien
 
 Modyfikator *const* jest uznawany jako część typu i następujące dwie instrukcje deklarują różne metody klasy Point. W szczególności deklarując metodę (w pliku .h) i definiując ją (w pliku .cpp) sygnatury metod nie mogą się różnić - w obu trzeba powtórzyć słowo *const*.
 
-### *Const* i skutku uboczne metod
+### *Const*, metody i ich skutki uboczne
 
 Można użyć operatora *const*, by zadeklarować, że metoda nie zmienia obiektu. W następującej definicji metody distanceTo
 
@@ -44,6 +44,16 @@ double Point::getX() const;
 ```
 
 W takim przypadku słowo kluczowe const dopisujemy na końcu, po nawiasie zamykającym listę argumentów.
+
+### *Const* i zwracana wartość
+
+Ostatnim miejscem, w którym możemy użyć modyfikatora *const* jest zwracana wartość:
+
+```c++
+const Point originPoint();
+```
+
+Obiekt zwrócony przez funkcję originPoint() nie może być modyfikowany.
 
 ## Źródła
 
