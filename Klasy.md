@@ -103,6 +103,25 @@ Obiekt zwrócony przez funkcję originPoint() nie może być modyfikowany.
 
 ## Alokacja zmiennych - stos i sterta
 
+```c++
+Klasa* k = new Klasa();
+delete k;
+
+double *t = new double[100];
+delete[] t;
+
+int i = 3;
+{
+  int i = 7;
+  {
+    int i = 13;
+    cout << i << endl;
+  }
+}
+cout << i << endl;
+
+```
+
 ## Źródła
 
 Przygotowując tę stronę korzystałem z materiałów umieszczonych na stronie [[http://courses.cms.caltech.edu/cs11/material/cpp/donnie/]].
