@@ -9,7 +9,7 @@ const float pi = 3.14;
 
 Stałej, zadeklarowanej w ten sposób używa się jak zmiennej. Słowo kluczowe *const* mówi, że wartość tej zmiennej nie jest modyfikowana. Próba podstawienia innej wartości zakończy się błędem kompilacji.
 
-### *const* i wartości przekazywane przez zmienną (referencję)
+### *Const* i wartości przekazywane przez zmienną (referencję)
 
 Czasami chcemy przekazać referencję jako argument funkcji nie po to, by modyfikować wartość zmiennej lecz ze względu na wydajność. Kopiowanie wartości zmiennej może być czasochłonne, zwłaszcza, gdy operacja wykonywana jest wielokrotnie (np. milion razy na sekundę). Możemy wtedy użyć słowa kluczowego *const*, by uniemożliwić zmianę wartości przekazywanej zmiennej.
 
@@ -19,3 +19,32 @@ double Point::distanceTo(const Point &p); // metoda nie może zmienić wartości
 ```
 
 Jeżeli chcesz przekazać zmienną (obiekt) przez referencję a nie chcesz zmieniać jej wartości, powinieneś zawsze używać modyfikatora *const*.
+
+Modyfikator *const* jest uznawany jako część typu i następujące dwie instrukcje deklarują różne metody klasy Point. W szczególności deklarując metodę (w pliku .h) i definiując ją (w pliku .cpp) sygnatury metod nie mogą się różnić - w obu trzeba powtórzyć słowo *const*.
+
+### *Const* i skutku uboczne metod
+
+Można użyć operatora *const*, by zadeklarować, że metoda nie zmienia obiektu. W następującej definicji metody distanceTo
+
+```c++
+double Point::distanceTo(const Point &p)
+{
+    double dx = getX() - p.getX();
+    double dy = getY() - p.getY();
+    double dz = getZ() - p.getZ();
+
+    return sqrt(dx * dx + dy * dy + dz * dz);
+}
+```
+
+jest problem: wywołujemy metodę getX() na obiekcie p, która być może obiekt ten modyfikuje. Za pomocą słowa kluczowego *const* możemy zadeklarować, że metoda nie modyfikuje obiektu i tylko takie metody można wywołać na obiektach zadeklarowanych jako *const*.
+
+```c++
+double Point::getX() const;
+```
+
+W takim przypadku słowo kluczowe const dopisujemy na końcu, po nawiasie zamykającym listę argumentów.
+
+## Źródła
+
+Przygotowując materiały korzystałem z materiałów umieszczonych na stronie [[http://courses.cms.caltech.edu/cs11/material/cpp/donnie/]].
