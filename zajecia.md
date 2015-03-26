@@ -1,8 +1,60 @@
 # Zajęcia
 
+## <a name="z4"></a> Czwarte zajęcia, 26 marca 2015
+
+- Dalsza część zabawy w klasy - operatory, modyfikator *const* i dynamiczne alokowanie pamięci 
+    na przykładzie klas Point i Vect.
+
+### Zadanie domowe.
+
+Proszę napisać implementację klasy Vect reprezentującej wektor w przestrzeni n-wymiarowej. Poniżej deklaracja klasy, z wymuszoną dynamiczną alokacją pamięci. Pamiętaj o właściwej implementacji konstruktora kopiującego.
+
+```c++
+class Vect;
+{
+    double* v;
+
+public:
+    Vect(int dim = 3)
+    {
+        v = new double[dim];
+    }
+
+    ~Vect()
+    {
+        delete[] v;
+    }
+
+    // konstruktor kopiujący
+    Vect(const Vect &w);
+    
+    void setCoordinate(int,double);
+    double getCoordinate(int) const;
+
+    friend istream& operator>>(istream&, Vect&);
+
+    Vect& operator+=(const Vect& p);
+    Vect& operator-=(const Vect& p);
+    
+    double norm() const;
+    
+    void normalize();
+};
+
+Vect operator+(const Vect &p1, const Vect &p2);
+Vect operator-(const Vect &p1, const Vect &p2);
+double operator*(const Vect &p1, const Vect &p2);
+
+Vect operator*(const Vect &p, double d);
+Vect operator*(double d, const Vect& p);
+
+ostream& operator<<(ostream &, const Vect);
+istream& operator>>(istream &, Vect&);
+```
+
 ## <a name="z3"></a> Trzecie zajęcia, 12 marca 2015
 
-- Klasy - prezentacja na przykładzie implementacji klasy Point
+- Zabawa w klasy - prezentacja na przykładzie implementacji klasy Point.
 
 ### Zadania domowe. Termin: 25 marca 2015, godz 23:59.
 
