@@ -1,3 +1,19 @@
+## Klasy
+
+### Konstruktory
+
+#### Konstruktor domyślny bezargumentowy
+
+#### Konstruktory z argumentami
+
+#### Konstruktor kopiujący
+
+### Destruktor
+
+## Referencje
+
+## Operatory
+
 ## Stałe
 
 ### Stałe zmienne :)
@@ -54,6 +70,8 @@ const Point originPoint();
 ```
 
 Obiekt zwrócony przez funkcję originPoint() nie może być modyfikowany.
+
+## Alokacja zmiennych - stos i sterta
 
 ## Źródła
 
