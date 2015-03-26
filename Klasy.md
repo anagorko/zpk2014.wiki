@@ -2,17 +2,47 @@
 
 ### Konstruktory
 
-#### Konstruktor domyślny bezargumentowy
+```c++
+class Klasa {
+public:
+    Klasa(); // Konstruktor domyślny
 
-#### Konstruktory z argumentami
+    Klasa(int a, float b = 1.5f); // Konstruktor dwuparametrowy, 
+                                  // z przypisaną wartością domyślną dla b
 
-#### Konstruktor kopiujący
+    Klasa(int a, float b, float c) : Klasa(a, b) {
+    } // Konstruktor wywołujący inny konstruktor
+
+    Klasa(const Klasa&); // Konstruktor kopiujący
+
+};
+
+Klasa k(1,3.5);
+```
 
 ### Destruktor
+
+Nie pobiera argumentów i nie zwraca wartości. Musi zwolnić całą alokowaną pamięć.
+
+```c++
+~Klasa();
+```
 
 ## Referencje
 
 ## Operatory
+
+```c++
+// Operator podstawienia
+Klasa& Klasa::operator=(const Klasa&);
+
+// Operator dodania w miejscu +=
+Klasa& Klasa::operator+=(const Klasa& k);
+
+// Operator dodawania +
+Klasa operator+(const Klasa &k1, const Klasa &k2);
+Klasa operator+(Klasa k1, const Klasa &k2); // można i tak
+```
 
 ## Stałe
 
