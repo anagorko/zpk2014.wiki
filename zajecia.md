@@ -9,7 +9,16 @@
 
 Proszę napisać implementację klasy Vect reprezentującej wektor w przestrzeni n-wymiarowej. Poniżej deklaracja klasy, z wymuszoną dynamiczną alokacją pamięci. Pamiętaj o właściwej implementacji konstruktora kopiującego.
 
+Plik vect.h:
+
 ```c++
+#ifndef __VECT_H__
+#define __VECT_H__
+
+#include<iostream>
+#include<math.h>
+using namespace std;
+
 class Vect;
 {
     double* v;
@@ -50,6 +59,55 @@ Vect operator*(double d, const Vect& p);
 
 ostream& operator<<(ostream &, const Vect);
 istream& operator>>(istream &, Vect&);
+
+#endif
+```
+
+Definicje metod i operatorów zadeklarowanych w vect.h wpisz w pliku vect.cpp. Testem poprawności implementacji jest wykonanie następującego programu
+
+```c++
+#include<iostream>
+using namespace std;
+
+#include "vect.h"
+
+int main()
+{    
+    Vect u(4, { 0, 1, 1, 1 }), v(4, { 1, 0, 1, 1 }), w(4, { 1, 1, 0, 1 } ), z(4, { 1, 1, 1, 0 });
+    Vect a(4), b(4), c(4), d(4);
+        
+    a = u; 
+    a.normalize();
+    
+    b = v - (v * a) * a;
+    b.normalize();
+    
+    c = w - (w * a) * a - (w * b) * b;
+    c.normalize();
+
+    d = z - (z * a) * a - (z * b) * b - (z * c) * c;
+    d.normalize();
+    
+    cout << endl << "Układ po ortogonalizacji." << endl << endl;
+    
+    cout << "a = " << a << endl;    
+    cout << "b = " << b << endl;    
+    cout << "c = " << c << endl;
+    cout << "d = " << d << endl;
+    
+    return 0;
+}
+```
+
+Wynikiem działania powinno być
+
+```
+Układ po ortogonalizacji.
+
+a = (0,0.57735,0.57735,0.57735)
+b = (0.774597,-0.516398,0.258199,0.258199)
+c = (0.507093,0.507093,-0.676123,0.169031)
+d = (0.377964,0.377964,0.377964,-0.755929)
 ```
 
 ## <a name="z3"></a> Trzecie zajęcia, 12 marca 2015
