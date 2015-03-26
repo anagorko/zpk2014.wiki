@@ -2,8 +2,12 @@
 
 ## <a name="z4"></a> Czwarte zajęcia, 26 marca 2015
 
-- Dalsza część zabawy w klasy - operatory, modyfikator *const* i dynamiczne alokowanie pamięci 
-    na przykładzie klas Point i Vect.
+- Dalsza część zabawy w klasy - na przykładzie klas Point i Vect.
+- Modyfikator *const*
+- Operator+= i operator+, implementacja jednego za pomocą drugiego
+- Dynamiczna alokacja pamięci - new i delete; zmienne lokalne; sterta i stos
+- Konstruktor kopiujący i podstawienie
+- Asercje
 
 ### Zadanie domowe.
 
@@ -136,6 +140,17 @@ void Vect::setCoordinate(int n, double c)
     v[n] = c;
 }
 ```
+
+Kilka uwag.
+
+- Klasa niewiele różni się od klasy Point. Trzeba jednak użyć pętli (bo wymiar nie jest z góry znany),
+    uwzględnić problemy związane z dynamiczną alokacją tablicy v i używać więcej asercji, bo nie możemy
+    np. dodać do siebie wektora z R^3 i wektora z R^4.
+- Należy zaimplementować konstruktor kopiujący i operator= tak, by tworzyły kopię tablicy zawierającej współrzędne. Domyślnie generowany kod nie będzie działał prawidłowo. Dlaczego?
+- Używaj funkcji assert() by sprawdzać kompatybilość typów (wymiar wektora) i zakresy.
+- Operator + zaimplementuj za pomocą operatora +=, podobnie z -.
+- Operacje w * d i d * w (w - wektor, d - skalar) to te same operacje. Nie duplikuj kodu.
+- Użyj iloczynu skalarnego, by obliczyć normę wektora. Nie duplikuj kodu!
 
 ## <a name="z3"></a> Trzecie zajęcia, 12 marca 2015
 
