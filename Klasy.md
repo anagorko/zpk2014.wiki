@@ -75,4 +75,4 @@ Obiekt zwrócony przez funkcję originPoint() nie może być modyfikowany.
 
 ## Źródła
 
-Przygotowując materiały korzystałem z materiałów umieszczonych na stronie [[http://courses.cms.caltech.edu/cs11/material/cpp/donnie/]].
+Przygotowując tę stronę korzystałem z materiałów umieszczonych na stronie [[http://courses.cms.caltech.edu/cs11/material/cpp/donnie/]].
