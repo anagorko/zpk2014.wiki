@@ -7,9 +7,9 @@
 ```c++
 Vect& Vect::operator=(const Vect &w)
 {
-    assert (&w != this);
-
     dim = w.getDimension();
+
+    if (v == w.v) return *this;
 
     delete[] v;
     v = new double[dim];
@@ -23,11 +23,7 @@ Vect& Vect::operator=(const Vect &w)
 
 Vect::Vect(const Vect &w)
 {
-    assert (&w != this);
-
     dim = w.getDimension();
-
-    delete[] v;
     v = new double[dim];
 
     for (int i = 0; i < getDimension(); i++) {
