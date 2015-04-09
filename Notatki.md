@@ -13,7 +13,7 @@ W zakresie kursu [[wstępu do programowania|http://main2.edu.pl/main2/courses/sh
 * Dynamiczna alokacja pamięci (sterta i stos)
 * Dziedziczenie, sekcja protected:, dziedziczenie wielokrotne
 * Metody abstrakcyjne, abstrakcyjne klasy bazowe, interfejsy
-* Polimorfizm: metody wirtualne, static_cast / dynamic_cast, wywoływanie metod klas nadrzędnych
+* Polimorfizm: metody wirtualne, static_cast / dynamic_cast, wywoływanie metod klas nadrzędnych, *, ->
 
 ## Klasy
 
