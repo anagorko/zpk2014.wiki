@@ -187,6 +187,48 @@ cout << i << endl;
 
 ## Dziedziczenie (inheritance)
 
+```c++
+#include <iostream>
+using namespace std;
+
+class A
+{
+protected:
+    string name;
+
+public:    
+    A() {
+        name = "A"; 
+    }
+    
+    void hello() {
+        cout << "My name is " << name << "." << endl;
+    };
+};
+
+class B : public A
+{
+public:
+    B() {
+        name = "B";
+    }
+    
+    void hello() {
+        cout << "Hi! "; A::hello();
+    }    
+};
+
+int main()
+{
+    A a; B b;
+    
+    a.hello();
+    b.hello();
+}
+```
+
+## Interfejsy (abstrakcyjne klasy bazowe)
+
 Zaprojektujemy klasy, których obiekty reprezentować będą figury geometryczne dobrze znane ze szkoły - koła, okręgi, trójkąty, czworokąty, prostokąty, kwadraty, deltoidy i inne.
 
 Naszym życzeniem jest, by figury te można było skalować i przesuwać, obliczać ich pole a w przyszłości - rysować na ekranie.
