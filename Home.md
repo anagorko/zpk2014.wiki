@@ -6,6 +6,7 @@ Potrzebne oprogramowanie: [[konfiguracja]].
 
 ## Zajęcia
 
+- [[9 kwietnia 2015|zajecia#z5]].
 - [[26 marca 2015|zajecia#z4]].
 - [[12 marca 2015|zajecia#z3]].
 - [[5 marca 2015|zajecia#z2]].
