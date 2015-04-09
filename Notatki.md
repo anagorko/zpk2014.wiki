@@ -1,3 +1,9 @@
+# Programowanie imperatywne w języku C
+
+W zakresie kursu [[wstępu do programowania|http://main2.edu.pl/main2/courses/show/6/]] z serwisu [[MAIN2|http://main2.edu.pl]].
+
+# Programowanie obiektowe
+
 ## Klasy
 
 ### Konstruktory
@@ -125,4 +131,4 @@ cout << i << endl;
 ## Źródła
 
 * B. Stroustrup, Programming Principles and Practice Using C++
-* [[D. Pinkston, Introduction to C++|http://courses.cms.caltech.edu/cs11/material/cpp/donnie/]].
+* D. Pinkston, [[Introduction to C++|http://courses.cms.caltech.edu/cs11/material/cpp/donnie/]].
