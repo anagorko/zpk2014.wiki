@@ -2,7 +2,18 @@
 
 W zakresie kursu [[wstępu do programowania|http://main2.edu.pl/main2/courses/show/6/]] z serwisu [[MAIN2|http://main2.edu.pl]].
 
-# Programowanie obiektowe
+# Programowanie obiektowe (w C++)
+
+## Checklista - co trzeba umieć
+
+* Klasa, obiekt, składowa, metody, sekcje public: i private:
+* Przekazywanie parametru przez wartość i przez zmienną, const
+* Konstruktory (w tym konstruktor domyślny, kopiujący i podstawienia)
+* Destruktor
+* Dynamiczna alokacja pamięci (sterta i stos)
+* Dziedziczenie, sekcja protected:, dziedziczenie wielokrotne
+* Metody abstrakcyjne, abstrakcyjne klasy bazowe, interfejsy
+* Polimorfizm: metody wirtualne, static_cast / dynamic_cast, wywoływanie metod klas nadrzędnych
 
 ## Klasy
 
