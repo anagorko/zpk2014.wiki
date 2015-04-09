@@ -112,7 +112,7 @@ const float pi = 3.14;
 
 Stałej, zadeklarowanej w ten sposób używa się jak zmiennej. Słowo kluczowe *const* mówi, że wartość tej zmiennej nie jest modyfikowana. Próba podstawienia innej wartości zakończy się błędem kompilacji.
 
-### *Const* i wartości przekazywane przez zmienną (referencję)
+### *const* i wartości przekazywane przez zmienną (referencję)
 
 Czasami chcemy przekazać referencję jako argument funkcji nie po to, by modyfikować wartość zmiennej lecz ze względu na wydajność. Kopiowanie wartości zmiennej może być czasochłonne, zwłaszcza, gdy operacja wykonywana jest wielokrotnie (np. milion razy na sekundę). Możemy wtedy użyć słowa kluczowego *const*, by uniemożliwić zmianę wartości przekazywanej zmiennej.
 
@@ -125,7 +125,7 @@ Jeżeli chcesz przekazać zmienną (obiekt) przez referencję a nie chcesz zmien
 
 Modyfikator *const* jest uznawany jako część typu i następujące dwie instrukcje deklarują różne metody klasy Point. W szczególności deklarując metodę (w pliku .h) i definiując ją (w pliku .cpp) sygnatury metod nie mogą się różnić - w obu trzeba powtórzyć słowo *const*.
 
-### *Const*, metody i ich skutki uboczne
+### *const*, metody i ich skutki uboczne
 
 Można użyć operatora *const*, by zadeklarować, że metoda nie zmienia obiektu. W następującej definicji metody distanceTo
 
@@ -148,7 +148,7 @@ double Point::getX() const;
 
 W takim przypadku słowo kluczowe const dopisujemy na końcu, po nawiasie zamykającym listę argumentów.
 
-### *Const* i zwracana wartość
+### *const* i zwracana wartość
 
 Ostatnim miejscem, w którym możemy użyć modyfikatora *const* jest zwracana wartość:
 
@@ -157,6 +157,8 @@ const Point originPoint();
 ```
 
 Obiekt zwrócony przez funkcję originPoint() nie może być modyfikowany.
+
+### *constexpr*
 
 ## Alokacja zmiennych - stos i sterta
 
@@ -178,6 +180,14 @@ int i = 3;
 cout << i << endl;
 
 ```
+
+### Konstruktor kopiujący
+
+### Konstruktor podstawienia
+
+## Dziedziczenie (inheritance)
+
+Zaprojektujemy klasy, których obiekty reprezentować będą figury geometryczne dobrze znane ze szkoły - koła, okręgi, trójkąty, czworokąty, prostokąty, kwadraty, deltoidy i inne.
 
 ## Źródła
 
