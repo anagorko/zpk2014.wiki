@@ -87,6 +87,18 @@ Nie pobiera argumentów i nie zwraca wartości. Musi zwolnić całą alokowaną 
 
 ## Referencje
 
+Przekazywanie parametrów przez wartość, to metoda domyślna.
+
+```c++
+  void f(int x);
+```
+
+Przekazywanie przez zmienną - z wykorzystaniem referencji. Pozwala to uniknąć kopiowania zmiennej.
+
+```c++
+  void f(int &x);
+```
+
 ## Operatory
 
 ```c++
@@ -168,7 +180,11 @@ delete k;
 
 double *t = new double[100];
 delete[] t;
+```
 
+## Przesłanianie nazw
+
+```c++
 int i = 3;
 {
   int i = 7;
