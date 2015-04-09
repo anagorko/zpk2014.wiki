@@ -251,6 +251,7 @@ public:
 
 Krótki namysł pokazuje problem, w jaki sposób reprezentować tak różne figury jak okrąg czy deltoid. Przychodzi nam tu z pomocą mechanizm dziedziczenia. Pozwala on nam wychwycić cechy wspólne różnych klas (ale mających cechy wspólne) w jednej klasie nadrzędnej, nazywanej interfejsem. Z zasady interfejs powinien być klasą abstrakcyjną, w której nie implementuje się żadnych metod. Wymaga to dodania kilku ozdobników do powyższego kodu.
 
+```c++
 class Figure
 {
 public:
@@ -260,7 +261,7 @@ public:
     virtual Figure* translate(double, double) = 0;
     virtual Figure* rotate(double) = 0;
 };
-
+```
 Zmieniliśmy jednocześnie typ zwracany przez metody modyfikujące z void na Figure*, by można było metody te wywoływać łańcuchowo. Dlaczego z * (czyli z użyciem wskaźnika)? Wyjaśni to następne pojęcie - polimorfizmu.
 
 Na razie zobaczmy, jak deklarować różne klasy implementujące ten interfejs:
