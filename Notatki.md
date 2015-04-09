@@ -189,6 +189,23 @@ cout << i << endl;
 
 Zaprojektujemy klasy, których obiekty reprezentować będą figury geometryczne dobrze znane ze szkoły - koła, okręgi, trójkąty, czworokąty, prostokąty, kwadraty, deltoidy i inne.
 
+Naszym życzeniem jest, by figury te można było skalować i przesuwać, obliczać ich pole a w przyszłości - rysować na ekranie.
+
+Nasze życzenia spełni klasa, której interfejs wygląda w następujący sposób.
+
+```c++
+class Figure
+{
+public:
+    double area();
+
+    void scale(double);
+    void translate(Vect);
+};
+```
+
+Krótki namysł pokazuje problem, w jaki sposób reprezentować tak różne figury jak okrąg czy deltoid. Przychodzi nam tu z pomocą mechanizm dziedziczenia. Pozwala on nam wychwycić cechy wspólne różnych klas (ale mających cechy wspólne) w jednej klasie nadrzędnej, w której wspólną część kodu implementuje się raz, unikając jego duplikacji.
+
 ## Źródła
 
 * B. Stroustrup, Programming Principles and Practice Using C++
