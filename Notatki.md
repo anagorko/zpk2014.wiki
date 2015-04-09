@@ -227,6 +227,8 @@ int main()
 }
 ```
 
+Dziedziczenie pozwala uniknąć duplikacji kodu, nie jest to jednak główna racja istnienia tego mechanizmu.
+
 ## Interfejsy (abstrakcyjne klasy bazowe)
 
 Zaprojektujemy klasy, których obiekty reprezentować będą figury geometryczne dobrze znane ze szkoły - koła, okręgi, trójkąty, czworokąty, prostokąty, kwadraty, deltoidy i inne.
