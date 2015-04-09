@@ -1,4 +1,4 @@
-# Programowanie imperatywne w języku C
+# Programowanie imperatywne
 
 W zakresie kursu [[wstępu do programowania|http://main2.edu.pl/main2/courses/show/6/]] z serwisu [[MAIN2|http://main2.edu.pl]].
 
