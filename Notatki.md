@@ -314,9 +314,9 @@ class Figure
 public:
     virtual double area() = 0;
     
-    virtual Figure* scale(double) = 0;
-    virtual Figure* translate(double, double) = 0;
-    virtual Figure* rotate(double) = 0;
+    virtual void scale(double) = 0;
+    virtual void translate(double, double) = 0;
+    virtual void rotate(double) = 0;
 };
 ```
 Zmieniliśmy jednocześnie typ zwracany przez metody modyfikujące z void na Figure*, by można było metody te wywoływać łańcuchowo. Dlaczego z * (czyli z użyciem wskaźnika)? Wyjaśni to następne pojęcie - polimorfizmu.
