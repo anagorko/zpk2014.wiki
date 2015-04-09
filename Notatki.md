@@ -124,4 +124,5 @@ cout << i << endl;
 
 ## Źródła
 
-Przygotowując tę stronę korzystałem z materiałów umieszczonych na stronie [[http://courses.cms.caltech.edu/cs11/material/cpp/donnie/]].
+* B. Stroustrup, Programming Principles and Practice Using C++
+* [[D. Pinkston, Introduction to C++|http://courses.cms.caltech.edu/cs11/material/cpp/donnie/]].
