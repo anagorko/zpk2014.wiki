@@ -6,6 +6,18 @@ W zakresie kursu [[wstępu do programowania|http://main2.edu.pl/main2/courses/sh
 
 ## Klasy
 
+Obiekt łączy sobie *stan* i *zachowanie*, czyli *dane* i *kod*. Klasa to sztanca, za pomocą której formowane są obiekty. Każda klasa definiuje nowy typ w programie.
+
+Każda klasa składa się ze składowych (members). Składowymi są albo dane (zmienne), albo metody (funkcje).
+
+Dane przechowują stan klasy; metody pozwalają ten stan modyfikować (określają zachowanie klasy).
+
+Można tworzyć wiele obiektów z danej klasy. Każdy ma swój zestaw zmiennych (danych - stan).
+
+Wywoływanie metod obiektu zmienia stan wyłącznie tego obiektu, nie zmieniając innych obiektów z danej klasy (choć są od tego wyjątki).
+
+Pojedyncze obiekty nazywamy instancjami danej klasy. Klasa nie jest obiektem.
+
 ### Konstruktory
 
 ```c++
