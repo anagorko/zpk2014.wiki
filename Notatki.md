@@ -33,6 +33,28 @@ int main()
 
 Oczywiście obiekty tak zadeklarowanej klasy Point są puste i nie można nic sensownego z nimi zrobić. Ale powyższy kod się skompiluje.
 
+Chcąc, by obiekty klasy Point reprezentowały punkty na płaszczyźnie musimy zdecydować się, w jakiej formie reprezentować punkty. Niech będzie to para współrzędnych x i y:
+
+```c++
+class Point
+{
+    double x,y;
+};
+```
+
+W ten sposób w klasie Point zadeklarowaliśmy dwie składowe reprezentujące jej stan. By ten stan odczytać i modyfikować tworzymy metody dostępowe i ustawiające.
+
+```c++
+class Point
+{
+    double x,y;
+public:
+    double getX();
+    double getY();
+    void setX(double);
+    void setY(double);
+};
+
 ### Konstruktory
 
 ```c++
