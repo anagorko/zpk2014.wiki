@@ -48,12 +48,14 @@ W ten sposób w klasie Point zadeklarowaliśmy dwie składowe reprezentujące je
 class Point
 {
     double x,y;
+
 public:
     double getX();
     double getY();
     void setX(double);
     void setY(double);
 };
+```
 
 ### Konstruktory
 
