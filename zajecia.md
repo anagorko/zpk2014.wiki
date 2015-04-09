@@ -3,6 +3,39 @@
 ## <a name="z5"></a> Piąte zajęcia, 9 kwietnia 2015
 
 - Jeszcze o konstruktorach kopiujących i operatorze podstawienia
+
+```c++
+Vect& Vect::operator=(const Vect &w)
+{
+    assert (&w != this);
+
+    dim = w.getDimension();
+
+    delete[] v;
+    v = new double[dim];
+
+    for (int i = 0; i < getDimension(); i++) {
+        setCoordinate(i, w.getCoordinate(i));
+    }
+
+    return *this;
+}
+
+Vect::Vect(const Vect &w)
+{
+    assert (&w != this);
+
+    dim = w.getDimension();
+
+    delete[] v;
+    v = new double[dim];
+
+    for (int i = 0; i < getDimension(); i++) {
+        setCoordinate(i, w.getCoordinate(i));
+    }
+}
+```
+
 - Dziedziczenie
 - Interfejsy
 - Dziedziczenie wielokrotne
