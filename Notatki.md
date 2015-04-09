@@ -18,6 +18,21 @@ Wywoływanie metod obiektu zmienia stan wyłącznie tego obiektu, nie zmieniają
 
 Pojedyncze obiekty nazywamy instancjami danej klasy. Klasa nie jest obiektem.
 
+Przykład deklaracji własnej klasy Point, która definiuje nowy typ w programie.
+
+```c++
+class Point
+{
+};
+
+int main()
+{
+    Point p;
+}
+```
+
+Oczywiście obiekty tak zadeklarowanej klasy Point są puste i nie można nic sensownego z nimi zrobić. Ale powyższy kod się skompiluje.
+
 ### Konstruktory
 
 ```c++
