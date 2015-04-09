@@ -183,7 +183,37 @@ cout << i << endl;
 
 ### Konstruktor kopiujący
 
+```c++
+Vect::Vect(const Vect &w)
+{
+    dim = w.getDimension();
+    v = new double[dim];
+
+    for (int i = 0; i < getDimension(); i++) {
+        setCoordinate(i, w.getCoordinate(i));
+    }
+}
+```
+
 ### Konstruktor podstawienia
+
+```c++
+Vect& Vect::operator=(const Vect &w)
+{
+    dim = w.getDimension();
+
+    if (v == w.v) return *this;
+
+    delete[] v;
+    v = new double[dim];
+
+    for (int i = 0; i < getDimension(); i++) {
+        setCoordinate(i, w.getCoordinate(i));
+    }
+
+    return *this;
+}
+```
 
 ## Dziedziczenie (inheritance)
 
