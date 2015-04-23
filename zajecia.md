@@ -24,7 +24,7 @@
 
 ### Zadanie domowe
 
-  Uruchom program [[dynablaster|https://github.com/anagorko/zpk2014/z7/dynablaster/dynablaster.cpp]] i przeczytaj jego kod źródłowy.
+  Uruchom program [[dynablaster|https://github.com/anagorko/zpk2014/blob/master/z7/dynablaster/dynablaster.cpp]] i przeczytaj jego kod źródłowy.
 
 ## <a name="z6"></a> Szóste zajęcia, 16 kwietnia 2015
 
