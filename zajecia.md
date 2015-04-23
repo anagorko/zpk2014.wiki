@@ -4,7 +4,7 @@
 
 ### Biblioteka Allegro
 
-- [[instalacja|https://github.com/anagorko/zpk2014/blob/master/z7/allegro_codeblocks.pdf]]
+- [[instalacja|https://raw.githubusercontent.com/anagorko/zpk2014/master/z7/allegro_codeblocks.pdf]]
 
 - [[API|http://alleg.sourceforge.net/a5docs/5.0.11/index.html]]
 
