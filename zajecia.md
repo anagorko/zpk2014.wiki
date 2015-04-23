@@ -1,5 +1,29 @@
 # Zajęcia
 
+## <a name="z7"></a> Siódme zajęcia, 23 kwietnia 2015
+
+### Biblioteka Allegro
+
+- [[instalacja|https://github.com/anagorko/zpk2014/z7/allegro_codeblocks.pdf]]
+
+- [[API|http://alleg.sourceforge.net/a5docs/5.0.11/index.html]]
+
+- Podstawy: display, put_pixel i [[allegro primitives|https://github.com/anagorko/zpk2014/z7/primitives.cpp]]
+
+- [[Font||https://github.com/anagorko/zpk2014/z7/primitives.cpp]]
+
+- [[Event Loop|https://github.com/anagorko/zpk2014/z7/bouncer.cpp]]
+
+- [[Keyboard|https://github.com/anagorko/zpk2014/z7/keyboard.cpp]]
+
+- [[Mouse|https://github.com/anagorko/zpk2014/z7/mouse.cpp]]
+
+- [[Tryb pełnoekranowy|https://github.com/anagorko/zpk2014/z7/fullscreen.cpp]]
+
+### Zadanie domowe
+
+  Uruchom program [[dynablaster|https://github.com/anagorko/zpk2014/z7/dynablaster/dynablaster.cpp]] i przeczytaj jego kod źródłowy.
+
 ## <a name="z6"></a> Szóste zajęcia, 16 kwietnia 2015
 
 - Struktury danych: stos, kolejka
