@@ -10,7 +10,9 @@
 
 - Podstawy: display, put_pixel i [[allegro primitives|https://github.com/anagorko/zpk2014/z7/primitives.cpp]]
 
-- [[Font||https://github.com/anagorko/zpk2014/z7/primitives.cpp]]
+- [[Font|https://github.com/anagorko/zpk2014/z7/primitives.cpp]]
+
+- [[Bitmap|https://github.com/anagorko/zpk2014/z7/load.cpp]]
 
 - [[Event Loop|https://github.com/anagorko/zpk2014/z7/bouncer.cpp]]
 
