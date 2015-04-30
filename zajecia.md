@@ -1,5 +1,15 @@
 # Zajęcia
 
+## <a name="z8"></a> Ósme zajęcia, 30 kwietnia 2015
+
+- Analiza projektu Galactic Mail
+
+### Zadanie domowe
+
+- Zmodyfikuj program galactic_mail tak, by:
+  * przy zakończeniu wyświetlał w oknie, przed jego zamknięciem, komunikat o liczbie przeżytych sekund
+  * poprawnie kończył pracę po wciśnięciu przycisku zamykającego okno
+
 ## <a name="z7"></a> Siódme zajęcia, 23 kwietnia 2015
 
 ### Biblioteka Allegro
