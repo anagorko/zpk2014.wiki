@@ -1,4 +1,4 @@
-* Game of Life (2) (A. Lisowska, R. Gapiński) (K. Gawron, M. Więcaszek)
+* Game of Life (2) (A. Lisowska, R. Gapiński) (K. Gawron, M. Więcaszek) (M. Rydziński)
 
   [[https://www.youtube.com/watch?v=CgOcEZinQ2I]]
   [[http://robert.nowotniak.com/pl/artificial-intelligence/GameOfLife/]]
@@ -11,7 +11,7 @@
   
   [[https://www.youtube.com/watch?v=YJHAiUFs6IQ&spfreload=10]]
 
-* Fraktal Mandelbrota
+* Fraktal Mandelbrota (H. Kleczyńska)
   
   [[https://www.youtube.com/watch?v=G_GBwuYuOOs]]
   wersja z dwiema gwiazdkami: [[https://www.youtube.com/watch?v=xO5fXGqeM5c]]
@@ -34,17 +34,17 @@
 
 * Snake (S. Tkaczyk)
 
-* Uwaga zakręt
+* Uwaga zakręt (M. Kalbarczyk, M. Łuczko)
   [[https://www.youtube.com/watch?v=3klMMYqXTpA&spfreload=10]]
 
-* Lunar Lander
+* Lunar Lander (P. Putowski)
   [[https://www.youtube.com/watch?v=IA00gtKia5s&spfreload=10]]
 
-* Space Invaders (fl) (A. Żukowska)
+* Space Invaders (fl) (A. Żukowska) (P. Kaczmarek)
 
-* Asteroids (fl)
+* Asteroids (fl) (P. Sokołowski)
 
-* Wisielec (P. Chojnowski) (P. Kuźlik)
+* Wisielec (P. Chojnowski) (P. Kuźlik) (T. Guściora)
 
 * Sokoban (2) (E. Kwiatowska, A. Kijowska ?)
 
@@ -56,4 +56,4 @@
   
   [[https://www.youtube.com/watch?v=XXHWNhzhGXc]]
 
-* Tetris (2) (M. Zwierz)
+* Tetris (2) (M. Zwierz) (E. Słodkowska, K. Tomaszewska)
