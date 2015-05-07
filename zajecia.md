@@ -1,5 +1,19 @@
 # Zajęcia
 
+## <a name="z8"></a> Dziewiąte zajęcia, 7 maja 2015
+
+- Wybór tematów projektów
+- Omówienie projektu implementacji na przykładzie tematu "Pong"
+
+### Zadanie domowe
+
+- Przygotowanie na *kartkach* (najchętniej widziane wydruki) projektu implementacji wybranego przez siebie tematu. Projekt implementacji powinien zawierać:
+
+* Szkice ekranów wyświetlanych przez program
+* Opis interakcji użytkownika z programem (jakimi klawiszami sterowany jest program, jak wprowadzane są dane jeżeli są potrzebne)
+* Schemat blokowy głównej pętli programu. W tym opis stanów programu i przejść między nimi (najlepiej w formie grafu - automatu skończonego)
+* Opis struktur danych: klas i ich interfejsy (oczywiście bez implementacji na tym etapie)
+
 ## <a name="z8"></a> Ósme zajęcia, 30 kwietnia 2015
 
 - Analiza projektu Galactic Mail
