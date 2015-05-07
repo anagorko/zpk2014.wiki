@@ -3,7 +3,7 @@
   [[https://www.youtube.com/watch?v=CgOcEZinQ2I]]
   [[http://robert.nowotniak.com/pl/artificial-intelligence/GameOfLife/]]
 
-* Mrówka Langtona (P. Nagórka)
+* Mrówka Langtona (P. Nagórka) (D. Traczewski)
 
   [[https://www.youtube.com/watch?v=nF7AGa7CV8s]]  
 
@@ -18,7 +18,7 @@
 
 * Wykresy funkcji 2D
 
-* Wykresy funkcji 3D (2) 
+* Wykresy funkcji 3D (2) (J. Kania-Morales)
  
   [[https://www.google.pl/#q=sin(x)*cos(y)]]
 
@@ -40,7 +40,7 @@
 * Lunar Lander
   [[https://www.youtube.com/watch?v=IA00gtKia5s&spfreload=10]]
 
-* Space Invaders (fl)
+* Space Invaders (fl) (A. Żukowska)
 
 * Asteroids (fl)
 
@@ -56,4 +56,4 @@
   
   [[https://www.youtube.com/watch?v=XXHWNhzhGXc]]
 
-* Tetris (2)
+* Tetris (2) (M. Zwierz)
