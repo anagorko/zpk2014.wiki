@@ -1,11 +1,11 @@
-* Game of Life (2)
+* Game of Life (2) (A. Lisowska, R. Gapiński) (K. Gawron, M. Więcaszek)
 
   [[https://www.youtube.com/watch?v=CgOcEZinQ2I]]
   [[http://robert.nowotniak.com/pl/artificial-intelligence/GameOfLife/]]
 
-* Mrówka Langtona
+* Mrówka Langtona (P. Nagórka)
 
-  [[https://www.youtube.com/watch?v=nF7AGa7CV8s]]
+  [[https://www.youtube.com/watch?v=nF7AGa7CV8s]]  
 
 * Symulator fizyki 2D
   
@@ -26,13 +26,13 @@
 
 * Bryły w 3D z przesłanianiem (2)
 
-* Flashcard Application
+* Flashcard Application (A. Biłas, K. Cieślukowska) (N. Dragun)
 
-* 2048
+* 2048 (M. Krupa)
 
 * Flappy Bird
 
-* Snake
+* Snake (S. Tkaczyk)
 
 * Uwaga zakręt
   [[https://www.youtube.com/watch?v=3klMMYqXTpA&spfreload=10]]
@@ -44,9 +44,9 @@
 
 * Asteroids (fl)
 
-* Wisielec
+* Wisielec (P. Chojnowski) (P. Kuźlik)
 
-* Sokoban (2)
+* Sokoban (2) (E. Kwiatowska, A. Kijowska ?)
 
 * Arkanoid (2) (fl)
 
