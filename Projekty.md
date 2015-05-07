@@ -11,7 +11,7 @@
   
   [[https://www.youtube.com/watch?v=YJHAiUFs6IQ&spfreload=10]]
 
-* Fraktal Mandelbrota (H. Kleczyńska)
+* Fraktal Mandelbrota (H. Kleczyńska) (A. Ignaczak)
   
   [[https://www.youtube.com/watch?v=G_GBwuYuOOs]]
   wersja z dwiema gwiazdkami: [[https://www.youtube.com/watch?v=xO5fXGqeM5c]]
@@ -32,7 +32,7 @@
 
 * Flappy Bird
 
-* Snake (S. Tkaczyk)
+* Snake (S. Tkaczyk) (R. Fischer)
 
 * Uwaga zakręt (M. Kalbarczyk, M. Łuczko)
   [[https://www.youtube.com/watch?v=3klMMYqXTpA&spfreload=10]]
