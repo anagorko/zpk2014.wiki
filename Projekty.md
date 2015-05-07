@@ -1,4 +1,4 @@
-* Game of Life 
+* Game of Life (2)
 
   [[https://www.youtube.com/watch?v=CgOcEZinQ2I]]
   [[http://robert.nowotniak.com/pl/artificial-intelligence/GameOfLife/]]
