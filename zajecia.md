@@ -2,7 +2,7 @@
 
 ## <a name="z8"></a> Dziewiąte zajęcia, 7 maja 2015
 
-- Wybór tematów projektów
+- Wybór [[tematów projektów|Projekty]]
 - Omówienie projektu implementacji na przykładzie tematu "Pong"
 
 ### Zadanie domowe
