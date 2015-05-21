@@ -13,7 +13,7 @@
   
   [[https://www.youtube.com/watch?v=YJHAiUFs6IQ&spfreload=10]]
 
-* Fraktal Mandelbrota (H. Kleczyńska) (A. Ignaczak) (M. Karlińska +)
+* Fraktal Mandelbrota (H. Kleczyńska) (A. Ignaczak +) (M. Karlińska +)
 
   [[https://www.youtube.com/watch?v=G_GBwuYuOOs]]
   wersja z dwiema gwiazdkami: [[https://www.youtube.com/watch?v=xO5fXGqeM5c]]
