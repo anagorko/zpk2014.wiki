@@ -481,3 +481,7 @@ int main(int argc, char ** argv)
 
 * B. Stroustrup, Programming Principles and Practice Using C++
 * D. Pinkston, [[Introduction to C++|http://courses.cms.caltech.edu/cs11/material/cpp/donnie/]].
+
+## Literatura
+
+J. Grębosz, Symfonia C++.
