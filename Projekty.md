@@ -48,7 +48,7 @@
 
 * Wisielec (P. Chojnowski +) (P. Kuźlik +) (T. Guściora)
 
-* Sokoban (2) (E. Kwiatowska, A. Kijowska +)
+* Sokoban (2) (E. Kwiatowska, A. Kijowska +) (M. Drygała, P. Lemberski +)
 
 * Arkanoid (2) (fl)
 
