@@ -38,7 +38,7 @@
 
 * Snake (S. Tkaczyk +) (R. Fischer)
 
-* Uwaga zakręt (M. Kalbarczyk, M. Łuczko)
+* Uwaga zakręt (M. Kalbarczyk, M. Łuczko +)
   [[https://www.youtube.com/watch?v=3klMMYqXTpA&spfreload=10]]
 
 * Lunar Lander (P. Putowski)
@@ -60,4 +60,4 @@
   
   [[https://www.youtube.com/watch?v=XXHWNhzhGXc]]
 
-* Tetris (2) (M. Zwierz) (E. Słodkowska, K. Tomaszewska)
+* Tetris (2) (M. Zwierz) (E. Słodkowska, K. Tomaszewska +)
