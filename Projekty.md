@@ -32,7 +32,7 @@
 
 * 2048 (M. Krupa +) (A. Kiełczewska +) (K. Gawron, M. Więcaszek +)
 
-* Just get 10 (D. Waszkiewicz)
+* Just get 10 (D. Waszkiewicz +)
 
 * Flappy Bird
 
