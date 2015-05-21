@@ -28,7 +28,7 @@
 
 * Bryły w 3D z przesłanianiem (2)
 
-* Flashcard Application (A. Biłas, K. Cieślukowska) (N. Dragun)
+* Flashcard Application (A. Biłas, K. Cieślukowska +) (N. Dragun)
 
 * 2048 (M. Krupa +) (A. Kiełczewska +) (K. Gawron, M. Więcaszek +)
 
