@@ -1,7 +1,9 @@
-* Game of Life (2) (A. Lisowska, R. Gapiński) (K. Gawron, M. Więcaszek) (M. Rydziński)
+* Game of Life (2) (K. Gawron, M. Więcaszek) (M. Rydziński)
 
   [[https://www.youtube.com/watch?v=CgOcEZinQ2I]]
   [[http://robert.nowotniak.com/pl/artificial-intelligence/GameOfLife/]]
+
+* Model Schellinga (2) (A. Lisowska, R. Gapiński)
 
 * Mrówka Langtona (P. Nagórka) (D. Traczewski)
 
@@ -44,7 +46,7 @@
 
 * Asteroids (fl) (P. Sokołowski)
 
-* Wisielec (P. Chojnowski) (P. Kuźlik) (T. Guściora)
+* Wisielec (P. Chojnowski +) (P. Kuźlik) (T. Guściora)
 
 * Sokoban (2) (E. Kwiatowska, A. Kijowska ?)
 
