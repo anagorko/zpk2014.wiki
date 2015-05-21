@@ -44,7 +44,7 @@
 
 * Space Invaders (fl) (A. Żukowska) (P. Kaczmarek)
 
-* Asteroids (fl) (P. Sokołowski)
+* Asteroids (fl) (P. Sokołowski +)
 
 * Wisielec (P. Chojnowski +) (P. Kuźlik +) (T. Guściora)
 
