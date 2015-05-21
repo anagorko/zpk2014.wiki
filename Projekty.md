@@ -44,7 +44,7 @@
 * Lunar Lander (P. Putowski)
   [[https://www.youtube.com/watch?v=IA00gtKia5s&spfreload=10]]
 
-* Space Invaders (fl) (A. Żukowska) (P. Kaczmarek)
+* Space Invaders (fl) (A. Żukowska) (P. Kaczmarek +)
 
 * Asteroids (fl) (P. Sokołowski +)
 
