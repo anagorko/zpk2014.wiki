@@ -1,4 +1,4 @@
-* Game of Life (2) (K. Gawron, M. Więcaszek) (M. Rydziński)
+* Game of Life (2)  (M. Rydziński)
 
   [[https://www.youtube.com/watch?v=CgOcEZinQ2I]]
   [[http://robert.nowotniak.com/pl/artificial-intelligence/GameOfLife/]]
@@ -30,7 +30,7 @@
 
 * Flashcard Application (A. Biłas, K. Cieślukowska) (N. Dragun)
 
-* 2048 (M. Krupa) (A. Kiełczewska)
+* 2048 (M. Krupa) (A. Kiełczewska +) (K. Gawron, M. Więcaszek +)
 
 * Flappy Bird
 
