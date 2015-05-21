@@ -30,11 +30,11 @@
 
 * Flashcard Application (A. Biłas, K. Cieślukowska) (N. Dragun)
 
-* 2048 (M. Krupa) (A. Kiełczewska +) (K. Gawron, M. Więcaszek +)
+* 2048 (M. Krupa +) (A. Kiełczewska +) (K. Gawron, M. Więcaszek +)
 
 * Flappy Bird
 
-* Snake (S. Tkaczyk) (R. Fischer)
+* Snake (S. Tkaczyk +) (R. Fischer)
 
 * Uwaga zakręt (M. Kalbarczyk, M. Łuczko)
   [[https://www.youtube.com/watch?v=3klMMYqXTpA&spfreload=10]]
