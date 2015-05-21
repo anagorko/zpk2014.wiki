@@ -28,7 +28,7 @@
 
 * Flashcard Application (A. Biłas, K. Cieślukowska) (N. Dragun)
 
-* 2048 (M. Krupa)
+* 2048 (M. Krupa) (A. Kiełczewska)
 
 * Flappy Bird
 
