@@ -5,7 +5,7 @@
 
 * Model Schellinga (2) (A. Lisowska, R. Gapiński +)
 
-* Mrówka Langtona (P. Nagórka) (D. Traczewski)
+* Mrówka Langtona (P. Nagórka +) (D. Traczewski +)
 
   [[https://www.youtube.com/watch?v=nF7AGa7CV8s]]  
 
@@ -48,7 +48,7 @@
 
 * Wisielec (P. Chojnowski +) (P. Kuźlik +) (T. Guściora)
 
-* Sokoban (2) (E. Kwiatowska, A. Kijowska ?)
+* Sokoban (2) (E. Kwiatowska, A. Kijowska +)
 
 * Arkanoid (2) (fl)
 
