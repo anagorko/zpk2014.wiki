@@ -26,3 +26,9 @@
   * 21 maja: zaliczony projekt projektu
   * 28 maja: przełożone: jeden krok symulacji (wiele kolorów)
   * 11 czerwca: menu, rysowanie jednej klatki na ekranie
+
+**Mrówka Langtona** - D. Traczewski
+
+  * 21 maja: zaliczony projekt projektu
+  * 28 maja: zaliczona metoda rysuj(set<Point> czarne, vector<Point> mrowki)
+  * 11 czerwca: pojedynczy krok symulacji + wyswietlanie (w jednym okienku)
