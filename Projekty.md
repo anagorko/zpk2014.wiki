@@ -1,7 +1,7 @@
 **Snake** - S. Tkaczyk
 
   * 21 maja: zaliczony projekt projektu
-  * 28 maja: zrobione ekrany menu
+  * 28 maja: wykonany ekran menu
   * 11 czerwca: działające okno gry
 
 **2048** - M. Krupa, A. Kiełczewska
