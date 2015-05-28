@@ -74,6 +74,10 @@
 
 **Game of Life** - M. Rydziński
 
-  * 28 maja: projekt projektu
+  * 28 maja: zaliczony projekt projektu
   * 11 czerwca: klasa Plansza opisująca stan komórek; metoda jedenKrokSymulacji(); rysowanie planszy
 
+**Fraktal Mandelbrota** - M. Karlińska
+
+  * 28 maja: zaliczony projekt projektu
+  * 11 czerwca: rysowanie zadanego fragmentu
