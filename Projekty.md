@@ -65,3 +65,9 @@
   * 21 maja: zaliczony projekt projektu
   * 28 maja: zaliczony pojedynczy ruch + testy w konsoli 
   * 11 czerwca: rysowanie planszy i granie
+
+**Uwaga zakręt** - M. Kalbarczyk, M. Łuczko
+
+  * 21 maja: zaliczony projekt projektu
+  * 28 maja: zaimplementowana tablica kolizji, przesuwanie węża + wyświetlanie
+  * 11 czerwca: działająca gra w wersji bez bonusów
