@@ -2,7 +2,7 @@
 
   * 21 maja: zaliczony projekt projektu
   * 28 maja: zrobione ekrany menu
-  * 11 czerwca: gra
+  * 11 czerwca: działające okno gry
 
 **2048** - M. Krupa, A. Kiełczewska
 
@@ -14,4 +14,4 @@
 
   * 21 maja: zaliczony projekt projektu
   * 28 maja: wykonana metoda "rysujPlansze()"
-  * 11 czerwca: działające okienko z grą; menu/ekran poczatkowy
+  * 11 czerwca: działające okno gry; menu/ekran poczatkowy
