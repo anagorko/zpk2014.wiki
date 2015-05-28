@@ -60,3 +60,8 @@
   * 28 maja: zaliczony projekt projektu
   * 11 czerwca: klasa Plansza (dwuwymiarowa tablica przechowująca stan pól); klasa Klocek (jeden z 19; ma metodę przyklejSie(plansza, pozycja); kolizja(plansza, pozycja) + wyswietlanie na konsoli (metoda rysuj(plansza, klocek, pozycja))
 
+**Just get 10** - D. Waszkiewicz
+
+  * 21 maja: zaliczony projekt projektu
+  * 28 maja: zaliczony pojedynczy ruch + testy w konsoli 
+  * 11 czerwca: rysowanie planszy i granie
