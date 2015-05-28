@@ -32,3 +32,9 @@
   * 21 maja: zaliczony projekt projektu
   * 28 maja: zaliczona metoda rysuj(set<Point> czarne, vector<Point> mrowki)
   * 11 czerwca: pojedynczy krok symulacji + wyswietlanie (w jednym okienku)
+
+**Model Schellinga** - A. Lisowska, R. Gapiński
+
+  * 21 maja: zaliczony projekt projektu
+  * 28 maja: przełożone: wersja konsolowa
+  * 11 czerwca: klasa Plansza (matematyczna część modelu) + wyświetlanie co najmniej na konsoli
