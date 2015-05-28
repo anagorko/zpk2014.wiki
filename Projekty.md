@@ -9,3 +9,9 @@ Snake - S. Tkaczyk
   * 21 maja: zaliczony projekt projektu
   * 28 maja: wykonana metoda "ruchWGore()"
   * 11 czerwca: konsolowa wersja gry (AK), graficzne wyswietlanie stanu obiektu Plansza (MK)
+
+Sokoban - E. Kwiatowska, A. Kijowska
+
+  * 21 maja: zaliczony projekt projektu
+  * 28 maja: wykonana metoda "rysujPlansze()"
+  * 11 czerwca: działające okienko z grą; menu/ekran poczatkowy
