@@ -38,3 +38,9 @@
   * 21 maja: zaliczony projekt projektu
   * 28 maja: przełożone: wersja konsolowa
   * 11 czerwca: klasa Plansza (matematyczna część modelu) + wyświetlanie co najmniej na konsoli
+
+**Sokoban** - M. Drygała, P. Lemberski
+
+  * 28 maja: zaliczony projekt projektu
+  * 11 czerwca: rysowanie jednego ekranu, ekran startowy i końcowy, klasa Plansza - reprezentująca aktualny stan poziomu wraz z metodami wczytaj(numer poziomu), wykonajRuch(jaki, &energia) oraz czyKoniec()
+
