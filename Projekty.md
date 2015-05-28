@@ -44,3 +44,8 @@
   * 28 maja: zaliczony projekt projektu
   * 11 czerwca: rysowanie jednego ekranu, ekran startowy i końcowy, klasa Plansza - reprezentująca aktualny stan poziomu wraz z metodami wczytaj(numer poziomu), wykonajRuch(jaki, &energia) oraz czyKoniec()
 
+**Wisielec** - P. Kuźlik
+
+  * 21 maja: zaliczony projekt projektu
+  * 28 maja: wersja konsolowa
+  * 11 czerwca: skończona wersja konsolowa + wyświetlanie szubienicy w okienku
