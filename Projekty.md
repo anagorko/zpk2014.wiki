@@ -21,3 +21,8 @@
   * 28 maja: zaliczony projekt projektu
   * 11 czerwca: reprezentacja danych (implementacja obiektów Tank, SpaceInvader, Missile, Shield, Explosion), rysowanie jednej klatki, implementacja menu
 
+**Mrówka Langtona** - P. Nagórka
+
+  * 21 maja: zaliczony projekt projektu
+  * 28 maja: przełożone: jeden krok symulacji (wiele kolorów)
+  * 11 czerwca: menu, rysowanie jednej klatki na ekranie
