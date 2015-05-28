@@ -81,3 +81,13 @@
 
   * 28 maja: zaliczony projekt projektu
   * 11 czerwca: rysowanie zadanego fragmentu
+
+**Tetris** - E. Słodkowska, K. Tomaszewska
+
+  * 21 maja: zaliczony projekt projektu
+  * 28 maja: 
+
+**Lunar Lander** - P. Putowski
+
+  * 28 maja: zaliczony projekt projektu
+  * 11 czerwca: implementacje obiektów statek, powierzchnia: generowanie powierzchni, ruch statku; wykrywanie kolizji i rysowanie obiektów + testy
