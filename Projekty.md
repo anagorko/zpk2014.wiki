@@ -2,16 +2,16 @@
 
   * 21 maja: zaliczony projekt projektu
   * 28 maja: wykonany ekran menu
-  * 11 czerwca: działające okno gry
+  * 11 czerwca: do zrobienia działające okno gry
 
 **2048** - M. Krupa, A. Kiełczewska
 
   * 21 maja: zaliczony projekt projektu
   * 28 maja: wykonana metoda "ruchWGore()"
-  * 11 czerwca: konsolowa wersja gry (AK), graficzne wyswietlanie stanu obiektu Plansza (MK)
+  * 11 czerwca: do zrobienia konsolowa wersja gry (AK), graficzne wyswietlanie stanu obiektu Plansza (MK)
 
 **Sokoban** - E. Kwiatowska, A. Kijowska
 
   * 21 maja: zaliczony projekt projektu
   * 28 maja: wykonana metoda "rysujPlansze()"
-  * 11 czerwca: działające okno gry; menu/ekran poczatkowy
+  * 11 czerwca: do zrobienia działające okno gry; menu/ekran poczatkowy
