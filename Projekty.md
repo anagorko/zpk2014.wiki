@@ -49,3 +49,8 @@
   * 21 maja: zaliczony projekt projektu
   * 28 maja: wersja konsolowa
   * 11 czerwca: skończona wersja konsolowa + wyświetlanie szubienicy w okienku
+
+**Wykresy 3D** - J. Kania-Morales
+
+  * 28 maja: projekt projektu
+  * 11 czerwca: działająca wersja 2D (wzór w notacji polskiej)
