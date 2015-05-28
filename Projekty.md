@@ -71,3 +71,9 @@
   * 21 maja: zaliczony projekt projektu
   * 28 maja: zaimplementowana tablica kolizji, przesuwanie węża + wyświetlanie
   * 11 czerwca: działająca gra w wersji bez bonusów
+
+**Game of Life** - M. Rydziński
+
+  * 28 maja: projekt projektu
+  * 11 czerwca: klasa Plansza opisująca stan komórek; metoda jedenKrokSymulacji(); rysowanie planszy
+
