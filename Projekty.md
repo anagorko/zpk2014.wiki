@@ -52,5 +52,11 @@
 
 **Wykresy 3D** - J. Kania-Morales
 
-  * 28 maja: projekt projektu
+  * 28 maja: zaliczony projekt projektu
   * 11 czerwca: działająca wersja 2D (wzór w notacji polskiej)
+
+**Tetris** - M. Zwierz
+
+  * 28 maja: zaliczony projekt projektu
+  * 11 czerwca: klasa Plansza (dwuwymiarowa tablica przechowująca stan pól); klasa Klocek (jeden z 19; ma metodę przyklejSie(plansza, pozycja); kolizja(plansza, pozycja) + wyswietlanie na konsoli (metoda rysuj(plansza, klocek, pozycja))
+
