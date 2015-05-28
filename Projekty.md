@@ -85,7 +85,7 @@
 **Tetris** - E. Słodkowska, K. Tomaszewska
 
   * 21 maja: zaliczony projekt projektu
-  * 28 maja: 
+  * 28 maja: działający ekran gry w trybie graficznym
 
 **Lunar Lander** - P. Putowski
 
