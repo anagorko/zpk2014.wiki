@@ -15,3 +15,9 @@
   * 21 maja: zaliczony projekt projektu
   * 28 maja: wykonana metoda "rysujPlansze()"
   * 11 czerwca: do zrobienia działające okno gry; menu/ekran poczatkowy
+
+**Space Invaders** - A. Żukowska
+
+  * 28 maja: zaliczony projekt projektu
+  * 11 czerwca: reprezentacja danych (implementacja obiektów Tank, SpaceInvader, Missile, Shield, Explosion), rysowanie jednej klatki, implementacja menu
+
