@@ -411,7 +411,7 @@ public:
     {
         int i = 0;
         for (const double & d: _v) {
-            assert(i + 1 < dim);
+            assert(i < dim);
             v[i++] = d;
         }
     }
