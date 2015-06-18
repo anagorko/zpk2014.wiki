@@ -80,6 +80,7 @@
 
   * 28 maja: zaliczony projekt projektu
   * 11 czerwca: klasa Plansza opisująca stan komórek; metoda jedenKrokSymulacji(); rysowanie planszy
+  * 18 czerwca: mechanika działa, do zrobienia okno z wyświetloną kolonią komórek
 
 **Fraktal Mandelbrota** - M. Karlińska
 
