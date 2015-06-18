@@ -34,6 +34,7 @@
   * 21 maja: zaliczony projekt projektu
   * 28 maja: zaliczona metoda rysuj(set<Point> czarne, vector<Point> mrowki)
   * 11 czerwca: pojedynczy krok symulacji + wyswietlanie (w jednym okienku)
+  * 18 czerwca: istotna część projektu zrobiona; pozostało sterowanie + edycja planszy
 
 **Model Schellinga** - A. Lisowska, R. Gapiński
 
