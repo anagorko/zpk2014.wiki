@@ -26,6 +26,7 @@
   * 21 maja: zaliczony projekt projektu
   * 28 maja: przełożone: jeden krok symulacji (wiele kolorów)
   * 11 czerwca: menu, rysowanie jednej klatki na ekranie
+  * 18 czerwca: do zrobienia: menu początkowe (np. trzy przyciski wyboru reguł i przycisk random, napis z informacją o numerze iteracji)
 
 **Mrówka Langtona** - D. Traczewski
 
