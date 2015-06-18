@@ -16,6 +16,7 @@
   * 21 maja: zaliczony projekt projektu
   * 28 maja: wykonana metoda "rysujPlansze()"
   * 11 czerwca: do zrobienia działające okno gry; menu/ekran poczatkowy
+  * 18 czerwca: projekt prawie gotowy; pozostał do zrobienia ekran końcowy
 
 **Space Invaders** - A. Żukowska
 
