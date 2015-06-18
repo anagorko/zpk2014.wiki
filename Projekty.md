@@ -9,6 +9,7 @@
   * 21 maja: zaliczony projekt projektu
   * 28 maja: wykonana metoda "ruchWGore()"
   * 11 czerwca: do zrobienia konsolowa wersja gry (AK), graficzne wyswietlanie stanu obiektu Plansza (MK)
+  * 18 czerwca: omówione menu, mechanika (obroty + ruch w górę)
 
 **Sokoban** - E. Kwiatowska, A. Kijowska
 
