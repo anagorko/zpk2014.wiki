@@ -100,3 +100,6 @@
 **Wisielec** - P. Chojnowski
 
   * 18 czerwca: prawie gotowy projekt zrobiony w C++ Builder
+
+**2048** - M. Więcaszek, K. Gawron
+
