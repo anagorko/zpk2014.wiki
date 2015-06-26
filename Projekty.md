@@ -76,6 +76,7 @@
   * 21 maja: zaliczony projekt projektu
   * 28 maja: zaimplementowana tablica kolizji, przesuwanie węża + wyświetlanie
   * 11 czerwca: działająca gra w wersji bez bonusów
+  * 26 czerwca: ocena: 20/20 (gratuluję)
 
 **Game of Life** - M. Rydziński
 
