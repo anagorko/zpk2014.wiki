@@ -3,7 +3,7 @@
   * 21 maja: zaliczony projekt projektu
   * 28 maja: wykonany ekran menu
   * 11 czerwca: do zrobienia działające okno gry
-  * 26 czerwca: ocena: 20/22 (bardzo dobrze wykonany projekt; drobne usterki - źle działa losowanie jabłka; segmentation fault przy wyjściu)
+  * 26 czerwca: ocena: 18/20 (bardzo dobrze wykonany projekt; drobne usterki - źle działa losowanie jabłka; segmentation fault przy wyjściu)
 
 **2048** - M. Krupa, A. Kiełczewska
 
