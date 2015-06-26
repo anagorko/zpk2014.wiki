@@ -98,6 +98,7 @@
 
   * 28 maja: zaliczony projekt projektu
   * 11 czerwca: implementacje obiektów statek, powierzchnia: generowanie powierzchni, ruch statku; wykrywanie kolizji i rysowanie obiektów + testy
+  * 26 czerwca: ocena 20/20 (gratuluję)
 
 **Wisielec** - P. Chojnowski
 
